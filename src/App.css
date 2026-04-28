@@ -1,0 +1,27 @@
+.app {
+  min-height: 100vh;
+  transition: background 0.3s ease;
+}
+
+[data-theme="dark"] .app {
+  background: linear-gradient(135deg, #0a0a1f 0%, #1a1a2e 100%);
+  color: #f8fafc;
+}
+
+[data-theme="light"] .app {
+  background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%);
+  color: #1a1a1a;
+}
+
+main {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  main {
+    padding: 1rem 0.5rem;
+  }
+}
