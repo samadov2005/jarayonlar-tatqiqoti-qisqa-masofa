@@ -24,9 +24,9 @@ const GuidePage = () => {
       example: `Misol:\nManbalar: T1(50), T2(40), T3(35)\nMaqsadlar: D1(45), D2(20), D3(30), D4(30)`
     },
     {
-      title: "Boshlang'ich yechim - North-West & Vogel",
+      title: "Boshlang'ich yechim - North-West, minimal xarajat & Vogel",
       icon: '🎯',
-      content: `North-West Corner: jadvalning chap yuqori burchagidan boshlanadi.\nVogel: har bir qator va ustun uchun jarima hisoblanadi, eng katta jarimada minimal hujayra tanlanadi.`
+      content: `North-West Corner: jadvalning chap yuqori burchagidan boshlanadi.\nMinimal xarajat: eng kichik xarajatli hujayradan boshlab taqsimlaydi.\nVogel: har bir qator va ustun uchun jarima hisoblanadi, eng katta jarimada minimal hujayra tanlanadi.`
     },
     {
       title: 'Optimallik tekshirish - MODI',

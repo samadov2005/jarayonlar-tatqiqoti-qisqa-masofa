@@ -39,6 +39,60 @@ const algorithms = {
     return { alloc, steps, totalCost };
   },
 
+  leastCost: (supply, demand, costs) => {
+    const m = supply.length, n = demand.length;
+    const s = [...supply], d = [...demand];
+    const alloc = Array.from({ length: m }, () => Array(n).fill(0));
+    const rowDone = Array(m).fill(false);
+    const colDone = Array(n).fill(false);
+    const steps = [];
+
+    while (s.some(v => v > 0) && d.some(v => v > 0)) {
+      let bestR = -1, bestC = -1, bestCost = Infinity, bestQty = -1;
+
+      for (let r = 0; r < m; r++) {
+        if (rowDone[r]) continue;
+
+        for (let c = 0; c < n; c++) {
+          if (colDone[c]) continue;
+
+          const qty = Math.min(s[r], d[c]);
+          if (
+            costs[r][c] < bestCost ||
+            (costs[r][c] === bestCost && qty > bestQty)
+          ) {
+            bestR = r;
+            bestC = c;
+            bestCost = costs[r][c];
+            bestQty = qty;
+          }
+        }
+      }
+
+      if (bestR === -1 || bestC === -1) break;
+
+      const qty = Math.min(s[bestR], d[bestC]);
+      alloc[bestR][bestC] += qty;
+      steps.push({
+        row: bestR,
+        col: bestC,
+        qty,
+        note: `Minimal xarajat usuliga ko'ra: ${bestCost} xarajatli hujayraga ${qty} birlik taqsimlash`
+      });
+
+      s[bestR] -= qty;
+      d[bestC] -= qty;
+
+      if (s[bestR] === 0) rowDone[bestR] = true;
+      if (d[bestC] === 0) colDone[bestC] = true;
+    }
+
+    const totalCost = alloc.reduce((sum, row, r) =>
+      sum + row.reduce((s2, v, c) => s2 + v * costs[r][c], 0), 0);
+
+    return { alloc, steps, totalCost };
+  },
+
   vogel: (supply, demand, costs) => {
     const m = supply.length, n = demand.length;
     const s = [...supply], d = [...demand];
@@ -276,6 +330,7 @@ function SolverPage() {
             <label style={{ color: colors.textSecondary }}>Algoritm tanlang</label>
             <select value={algorithm} onChange={(e) => setAlgorithm(e.target.value)}>
               <option value="northWest">North-West Corner method</option>
+              <option value="leastCost">Minimal xarajat usuli</option>
               <option value="vogel">Vogel's Approximation method</option>
             </select>
           </div>

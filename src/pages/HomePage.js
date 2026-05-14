@@ -110,6 +110,22 @@ function HomePage() {
             </div>
           </div>
           <div className="algo-item" style={{
+            background: isDark
+              ? 'rgba(30, 41, 59, 0.4)'
+              : 'rgba(248, 249, 250, 0.8)',
+            border: `1px solid ${colors.border}`
+          }}>
+            <div className="algo-number" style={{
+              background: isDark
+                ? 'linear-gradient(135deg, #00d4ff, #00b8ff)'
+                : 'linear-gradient(135deg, #0084ff, #0066cc)'
+            }}>2</div>
+            <div className="algo-content">
+              <h4 style={{ color: colors.text }}>Minimal xarajat usuli</h4>
+              <p style={{ color: colors.textSecondary }}>Eng kichik xarajatli hujayradan boshlab taqsimlaydi.</p>
+            </div>
+          </div>
+          <div className="algo-item" style={{
             background: isDark 
               ? 'rgba(30, 41, 59, 0.4)' 
               : 'rgba(248, 249, 250, 0.8)',
@@ -119,7 +135,7 @@ function HomePage() {
               background: isDark
                 ? 'linear-gradient(135deg, #00d4ff, #00b8ff)'
                 : 'linear-gradient(135deg, #0084ff, #0066cc)'
-            }}>2</div>
+            }}>3</div>
             <div className="algo-content">
               <h4 style={{ color: colors.text }}>Vogel yondashish usuli</h4>
               <p style={{ color: colors.textSecondary }}>Eng yaxshi natija beradigan aniq algoritm.</p>
@@ -135,7 +151,7 @@ function HomePage() {
               background: isDark
                 ? 'linear-gradient(135deg, #00d4ff, #00b8ff)'
                 : 'linear-gradient(135deg, #0084ff, #0066cc)'
-            }}>3</div>
+            }}>4</div>
             <div className="algo-content">
               <h4 style={{ color: colors.text }}>Optimalligi tekshirish va MODI usuli</h4>
               <p style={{ color: colors.textSecondary }}>Yechimning maqsadga muvofiqligini tekshiradi.</p>
@@ -151,7 +167,7 @@ function HomePage() {
         border: `1px solid ${colors.primary}50`
       }}>
         <h2 style={{ color: colors.text }}>Hoziroq sinab ko'ring!</h2>
-        <p style={{ color: colors.textSecondary }}>North-West, Vogel va MODI usullari bilan transport masalasini yeching</p>
+        <p style={{ color: colors.textSecondary }}>North-West, minimal xarajat, Vogel va MODI usullari bilan transport masalasini yeching</p>
         <Link to="/solver" className="btn btn-gradient">
           Masala yechishni boshlash <Zap size={20} />
         </Link>
