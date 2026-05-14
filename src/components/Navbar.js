@@ -36,7 +36,7 @@ function Navbar() {
           </li>
           <li className="navbar-item">
             <NavLink to="/solver" className={linkClass} style={linkStyle} onClick={closeMenu}>
-              🧮 Masala Yechish
+              🧮 Masala yechish
             </NavLink>
           </li>
           <li className="navbar-item">
@@ -62,6 +62,7 @@ function Navbar() {
 
           <button
             className="menu-toggle"
+            onClick={() => setIsOpen(!isOpen)}
             style={{ color: colors.primary }}
             aria-label="Menyu"
           >

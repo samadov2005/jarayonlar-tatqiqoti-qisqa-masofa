@@ -4,13 +4,21 @@ const ThemeContext = createContext();
 
 export function ThemeProvider({ children }) {
   const [isDark, setIsDark] = useState(() => {
-    // Brauzer xotirasi tekshirish
-    const saved = localStorage.getItem('theme');
-    return saved ? JSON.parse(saved) : true;
+    // Brauzer xotirasi tekshirish (private mode da xato bo'lmasligi uchun try-catch)
+    try {
+      const saved = localStorage.getItem('theme');
+      return saved ? JSON.parse(saved) : true;
+    } catch {
+      return true;
+    }
   });
 
   useEffect(() => {
-    localStorage.setItem('theme', JSON.stringify(isDark));
+    try {
+      localStorage.setItem('theme', JSON.stringify(isDark));
+    } catch {
+      // Private mode yoki storage bloklangan — o'tkazib yuboriladi
+    }
     // HTML-ga dark class qo'shish/olib tashlash
     if (isDark) {
       document.documentElement.setAttribute('data-theme', 'dark');

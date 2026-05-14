@@ -7,10 +7,10 @@ function LearningPage() {
 
   const modules = [
     {
-      title: 'Transport Masalasi Nima?',
+      title: 'Transport masalasi nima?',
       lessons: [
         {
-          title: 'Tasnif va Ta\'rifi',
+          title: 'Tasnif va ta\'rifi',
           content: `Transport masalasi (TP) chiziqli dasturlashning maxsus turi bo'lib, mintaqadan mahsulotni barcha istiqbolga eng kam xarajat bilan yetkazish masalasini yechadi.
 
 Asosiy tarkibiy qismlar:
@@ -24,7 +24,7 @@ Asosiy tarkibiy qismlar:
           }
         },
         {
-          title: 'Asosiy Tushunchalar',
+          title: 'Asosiy tushunchalar',
           content: `Manzillar matritsasi, Talab-Yetkazilish balansi, Balansli va Nobalansli masalalar.
 
 xij - i manbasidan j istiqbolga yetkazilgan miqdor
@@ -39,10 +39,10 @@ bj - j istiqboldagi talab`,
       ]
     },
     {
-      title: 'Boshlang\'ich Yechimini Topish',
+      title: 'Boshlang\'ich yechimini topish',
       lessons: [
         {
-          title: 'North-West Corner Method',
+          title: 'North-West Corner method',
           content: `Eng sodda va tezkor usul. Chap tepa hujrayadan boshlanib, ketma-ket to'g'ri va pastga harakat qiladi.
 
 Boshlashlar:
@@ -57,7 +57,7 @@ Boshlashlar:
           }
         },
         {
-          title: 'Vogel\'s Approximation Method (VAM)',
+          title: 'Vogel\'s Approximation method (VAM)',
           content: `Ko'proq aniq usul. Ur/oyib jarimalarini hisoblab, eng ziyada jarima bo'lgan qatorga eng kam xarajatli hujraya tanlaydi.
 
 Boshlashlar:
@@ -67,17 +67,17 @@ Boshlashlar:
 4. Shu qator/ustundagi minimal xarajatli hujrayaga min(a,b) qo'yish
 5. Jarayonni takrorlash`,
           example: {
-            title: 'Jarima Hisoblash:',
+            title: 'Jarima hisoblash:',
             text: 'Qator xarajatlari: [2, 3, 5, 8]\nEngi kichik ikki: 2 va 3\nJarima = 3 - 2 = 1'
           }
         }
       ]
     },
     {
-      title: 'Optimalligi Tekshirish',
+      title: 'Optimalligi tekshirish',
       lessons: [
         {
-          title: 'MODI Method (u-v method)',
+          title: 'MODI method (u-v method)',
           content: `Yechimning optimalligini tekshirish va agar optimalali bo'lmasa, yangi yechimni topish.
 
 Boshlashlar:
@@ -101,7 +101,7 @@ Boshlashlar:
   return (
     <main className="learning">
       <div className="learning-header">
-        <h1>O'quv Platformasi</h1>
+        <h1>O'quv platformasi</h1>
         <p>Transport masalasini bosqichma-bosqich o'rganing</p>
       </div>
 

@@ -8,28 +8,28 @@ const GuidePage = () => {
   const [selectedVideo, setSelectedVideo] = useState(null);
 
   const videoLessons = [
-    { id: 1, title: 'Transport Masalasiga Kirish (LP)', description: "Transport masalasining LP ko'rinishda ifodalanishi va asosiy tushunchalar.", duration: '6:41', thumbnail: '📦', url: 'https://www.youtube.com/embed/WZIyL6pcItY' },
-    { id: 2, title: 'North-West Corner Usuli', description: "Boshlang'ich yechimni tez topish — shimoli-g'arbiy burchak usuli.", duration: '13:12', thumbnail: '🎯', url: 'https://www.youtube.com/embed/9BGFSDAcEMA' },
-    { id: 3, title: "Vogel's Approximation Usuli", description: "Jarima asosida aniqroq boshlang'ich yechim topish.", duration: '9:21', thumbnail: '📊', url: 'https://www.youtube.com/embed/LJfrptTNuis' },
-    { id: 4, title: 'MODI Usuli bilan Optimallik Tekshirish', description: 'u-v usuli yordamida yechimning optimalligini tekshirish.', duration: '12:55', thumbnail: '✅', url: 'https://www.youtube.com/embed/svIa74VyXOo' },
-    { id: 5, title: 'Transport Masalasini To\'liq Yechish', description: "Bosidan oxiriga qadar to'liq yechim jarayoni.", duration: '23:31', thumbnail: '🚀', url: 'https://www.youtube.com/embed/EQO72BW4AOk' },
-    { id: 6, title: 'MODI va Optimal Jami Xarajat', description: 'Optimal yechimni topish va jami xarajatni hisoblash.', duration: '8:51', thumbnail: '🏆', url: 'https://www.youtube.com/embed/r05tMndo7-8' }
+    { id: 1, title: 'Transport masalasiga kirish (LP)', description: "Transport masalasining LP ko'rinishda ifodalanishi va asosiy tushunchalar.", duration: '6:41', thumbnail: '📦', url: 'https://www.youtube.com/embed/WZIyL6pcItY' },
+    { id: 2, title: 'North-West Corner usuli', description: "Boshlang'ich yechimni tez topish — shimoli-g'arbiy burchak usuli.", duration: '13:12', thumbnail: '🎯', url: 'https://www.youtube.com/embed/9BGFSDAcEMA' },
+    { id: 3, title: "Vogel's Approximation usuli", description: "Jarima asosida aniqroq boshlang'ich yechim topish.", duration: '9:21', thumbnail: '📊', url: 'https://www.youtube.com/embed/LJfrptTNuis' },
+    { id: 4, title: 'MODI usuli bilan optimallik tekshirish', description: 'u-v usuli yordamida yechimning optimalligini tekshirish.', duration: '12:55', thumbnail: '✅', url: 'https://www.youtube.com/embed/svIa74VyXOo' },
+    { id: 5, title: 'Transport masalasini to\'liq yechish', description: "Bosidan oxiriga qadar to'liq yechim jarayoni.", duration: '23:31', thumbnail: '🚀', url: 'https://www.youtube.com/embed/EQO72BW4AOk' },
+    { id: 6, title: 'MODI va optimal jami xarajat', description: 'Optimal yechimni topish va jami xarajatni hisoblash.', duration: '8:51', thumbnail: '🏆', url: 'https://www.youtube.com/embed/r05tMndo7-8' }
   ];
 
   const sections = [
     {
-      title: "Transport Masalasi - Ta'rif va Asoslari",
+      title: "Transport masalasi - ta'rif va asoslari",
       icon: '📦',
       content: `Transport masalasi bir nechta manbaadan bir nechta maqsad joylarga mahsulotni eng kam umumiy xarajat bilan yetkazishni topish muammosidir.\n\nManbalar (sources), Maqsad joylar (destinations), Yetkazilish (supply), Talab (demand), Xarajat (cost), Taqsimlash (allocation).\n\nBalansli masalada jami yetkazilish jami talabga teng bo'ladi.`,
       example: `Misol:\nManbalar: T1(50), T2(40), T3(35)\nMaqsadlar: D1(45), D2(20), D3(30), D4(30)`
     },
     {
-      title: "Boshlang'ich Yechim - North-West & Vogel",
+      title: "Boshlang'ich yechim - North-West & Vogel",
       icon: '🎯',
       content: `North-West Corner: jadvalning chap yuqori burchagidan boshlanadi.\nVogel: har bir qator va ustun uchun jarima hisoblanadi, eng katta jarimada minimal hujayra tanlanadi.`
     },
     {
-      title: 'Optimallik Tekshirish - MODI',
+      title: 'Optimallik tekshirish - MODI',
       icon: '✅',
       content: "MODI (u-v) usuli yordamida u va v qiymatlari topilib, bo'sh hujayralarning reduced costlari hisoblanadi. Agar hammasi >= 0 bo'lsa yechim optimal."
     }
@@ -44,12 +44,12 @@ const GuidePage = () => {
       color: colors.text
     }}>
       <div className="guide-header">
-        <h1>O'quv Qo'llanmasi</h1>
+        <h1>O'quv qo'llanmasi</h1>
         <p style={{ color: colors.textSecondary }}>Transport masalasini nazariyadan amaliyotgacha to'liq o'rganing.</p>
       </div>
 
       <section className="video-section" style={{ borderTopColor: colors.primary }}>
-        <h2 style={{ color: colors.primary }}>Video Darsliklar</h2>
+        <h2 style={{ color: colors.primary }}>Video darsliklar</h2>
         <p className="section-subtitle" style={{ color: colors.textSecondary }}>Transport masalasi bo'yicha tanlangan inglizcha video darslar</p>
 
         <div className="video-grid">
@@ -117,55 +117,55 @@ const GuidePage = () => {
       </div>
 
       <section className="resources-section">
-        <h2 style={{ color: colors.text }}>Qo'shimcha Resurslar</h2>
+        <h2 style={{ color: colors.text }}>Qo'shimcha resurslar</h2>
         <div className="resources-grid">
           <div className="resource-card" style={{ border: `1px solid ${colors.border}` }}>
             <BookOpen size={32} style={{ color: colors.primary }} />
-            <h3 style={{ color: colors.text }}>Tarixiy Rivojlanish</h3>
+            <h3 style={{ color: colors.text }}>Tarixiy rivojlanish</h3>
             <p style={{ color: colors.textSecondary }}>Transport masalasi 1940-50 yillarda chiziqli dasturlashning rivojlanishi bilan ilmiy asosga ega bo'ldi.</p>
           </div>
 
           <div className="resource-card" style={{ border: `1px solid ${colors.border}` }}>
             <Code size={32} style={{ color: colors.primary }} />
-            <h3 style={{ color: colors.text }}>Algoritm Murakkabligi</h3>
+            <h3 style={{ color: colors.text }}>Algoritm murakkabligi</h3>
             <p style={{ color: colors.textSecondary }}>
               <strong>North-West Corner:</strong> O(m + n)<br />
-              <strong>Vogel's Method:</strong> O((m + n)²)<br />
+              <strong>Vogel's method:</strong> O((m + n)²)<br />
               <strong>MODI:</strong> O(m × n)
             </p>
           </div>
 
           <div className="resource-card" style={{ border: `1px solid ${colors.border}` }}>
             <Download size={32} style={{ color: colors.primary }} />
-            <h3 style={{ color: colors.text }}>Amaliy Qo'llanish</h3>
+            <h3 style={{ color: colors.text }}>Amaliy qo'llanish</h3>
             <p style={{ color: colors.textSecondary }}>Logistika, ishlab chiqarish va taqsimlash tarmoqlarida keng qo'llaniladi.</p>
           </div>
         </div>
       </section>
 
       <section className="formula-section">
-        <h2 style={{ color: colors.text }}>Matematik Formulalar</h2>
+        <h2 style={{ color: colors.text }}>Matematik formulalar</h2>
         <div className="formulas">
           <div className="formula-card" style={{ border: `1px solid ${colors.primary}30` }}>
-            <h4 style={{ color: colors.primary }}>Maqsad funksiyasi (Minimizatsiya)</h4>
+            <h4 style={{ color: colors.primary }}>Maqsad funksiyasi (minimizatsiya)</h4>
             <code style={{ color: colors.textSecondary }}>Z = Σ_i Σ_j c_ij × x_ij</code>
             <p className="formula-desc" style={{ color: colors.textSecondary }}>Jami xarajatni minimal qilish.</p>
           </div>
 
           <div className="formula-card" style={{ border: `1px solid ${colors.primary}30` }}>
-            <h4 style={{ color: colors.primary }}>Talab Chegarasi</h4>
+            <h4 style={{ color: colors.primary }}>Talab chegarasi</h4>
             <code style={{ color: colors.textSecondary }}>Σ_i x_ij = b_j</code>
           </div>
 
           <div className="formula-card" style={{ border: `1px solid ${colors.primary}30` }}>
-            <h4 style={{ color: colors.primary }}>Yetkazilish Chegarasi</h4>
+            <h4 style={{ color: colors.primary }}>Yetkazilish chegarasi</h4>
             <code style={{ color: colors.textSecondary }}>Σ_j x_ij = a_i</code>
           </div>
         </div>
       </section>
 
       <section className="tips-section">
-        <h2 style={{ color: colors.primary }}>Muhim Maslahatlar</h2>
+        <h2 style={{ color: colors.primary }}>Muhim maslahatlar</h2>
         <ul className="tips-list">
           <li style={{ color: colors.textSecondary }}><strong>Balans:</strong> Masalani yechishdan oldin supply va demand qiymatlarini tekshiring.</li>
           <li style={{ color: colors.textSecondary }}><strong>Degeneratsiya:</strong> Agar bazis elementlar soni kam bo'lsa, degeneratsiyani hisobga oling.</li>

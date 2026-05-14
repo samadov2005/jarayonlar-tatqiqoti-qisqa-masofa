@@ -10,21 +10,21 @@ function HomePage() {
   const features = [
     {
       icon: '📚',
-      title: 'O\'quv Kursi',
+      title: 'O\'quv kursi',
       description: 'Transport masalasini bosqichma-bosqich o\'rganing',
       link: '/learn',
       color: 'blue'
     },
     {
       icon: '🧮',
-      title: 'Masala Yechuvchisi',
+      title: 'Masala yechuvchisi',
       description: 'Avtomatik algoritmlar yordamida tez va aniq yechim oling',
       link: '/solver',
       color: 'purple'
     },
     {
       icon: '📖',
-      title: 'Batafsil Qo\'llanma',
+      title: 'Batafsil qo\'llanma',
       description: 'To\'liq o\'quv materiallari, video va misollar',
       link: '/guide',
       color: 'green'
@@ -36,15 +36,15 @@ function HomePage() {
       <section className="hero-section">
         <div className="hero-content">
           <h1 className="hero-title" style={{ color: colors.text }}>
-            <span>Transport Masalasi —</span>
-            <span className="gradient-text"> O'rganish va Yechish</span>
+            <span>Transport masalasi —</span>
+            <span className="gradient-text"> o'rganish va yechish</span>
           </h1>
           <p className="hero-subtitle" style={{ color: colors.textSecondary }}>
             Operatsiyalar tadqiqotining transport masalasini bosqichma-bosqich o'rganing va onlayn yeching
           </p>
           <div className="hero-buttons">
             <Link to="/solver" className="btn btn-primary">
-              Masala Yechish <ArrowRight size={20} />
+              Masala yechish <ArrowRight size={20} />
             </Link>
             <Link to="/learn" className="btn btn-secondary">
               O'rganish
@@ -64,7 +64,7 @@ function HomePage() {
           : 'rgba(248, 249, 250, 0.8)',
         border: `1px solid ${colors.border}`
       }}>
-        <h2 className="section-title" style={{ color: colors.text }}>Asosiy Xususiyatlar</h2>
+        <h2 className="section-title" style={{ color: colors.text }}>Asosiy xususiyatlar</h2>
         <div className="features-grid">
           {features.map((feature, index) => (
             <Link key={index} to={feature.link} className="feature-card" style={{
@@ -91,7 +91,7 @@ function HomePage() {
           ? 'transparent' 
           : 'transparent'
       }}>
-        <h2 className="section-title" style={{ color: colors.text }}>Qo'llaniladigan Algoritmlar</h2>
+        <h2 className="section-title" style={{ color: colors.text }}>Qo'llaniladigan algoritmlar</h2>
         <div className="algorithms-list">
           <div className="algo-item" style={{
             background: isDark 
@@ -105,7 +105,7 @@ function HomePage() {
                 : 'linear-gradient(135deg, #0084ff, #0066cc)'
             }}>1</div>
             <div className="algo-content">
-              <h4 style={{ color: colors.text }}>North-West Corner Usuli</h4>
+              <h4 style={{ color: colors.text }}>North-West Corner usuli</h4>
               <p style={{ color: colors.textSecondary }}>Eng sodda va tezkor usul. Chap tepa hujrayadan boshlaydi.</p>
             </div>
           </div>
@@ -121,7 +121,7 @@ function HomePage() {
                 : 'linear-gradient(135deg, #0084ff, #0066cc)'
             }}>2</div>
             <div className="algo-content">
-              <h4 style={{ color: colors.text }}>Vogel Yondashish Usuli</h4>
+              <h4 style={{ color: colors.text }}>Vogel yondashish usuli</h4>
               <p style={{ color: colors.textSecondary }}>Eng yaxshi natija beradigan aniq algoritm.</p>
             </div>
           </div>
@@ -137,7 +137,7 @@ function HomePage() {
                 : 'linear-gradient(135deg, #0084ff, #0066cc)'
             }}>3</div>
             <div className="algo-content">
-              <h4 style={{ color: colors.text }}>Optimalligi Tekshirish va MODI Usuli</h4>
+              <h4 style={{ color: colors.text }}>Optimalligi tekshirish va MODI usuli</h4>
               <p style={{ color: colors.textSecondary }}>Yechimning maqsadga muvofiqligini tekshiradi.</p>
             </div>
           </div>
@@ -153,7 +153,7 @@ function HomePage() {
         <h2 style={{ color: colors.text }}>Hoziroq sinab ko'ring!</h2>
         <p style={{ color: colors.textSecondary }}>North-West, Vogel va MODI usullari bilan transport masalasini yeching</p>
         <Link to="/solver" className="btn btn-gradient">
-          Masala Yechishni Boshlash <Zap size={20} />
+          Masala yechishni boshlash <Zap size={20} />
         </Link>
       </section>
     </main>

@@ -196,7 +196,7 @@ function SolverPage() {
       color: colors.text
     }}>
       <div className="solver-header">
-        <h1 style={{ color: colors.text }}>Transport Masalasini Yechish</h1>
+        <h1 style={{ color: colors.text }}>Transport masalasini yechish</h1>
         <p style={{ color: colors.textSecondary }}>Manba va talab miqdorlarini kiriting, algoritm tanlang va yeching</p>
       </div>
 
@@ -207,7 +207,7 @@ function SolverPage() {
             : 'rgba(248, 249, 250, 0.8)',
           border: `1px solid ${colors.border}`
         }}>
-          <h2 style={{ color: colors.primary }}>1. Ma'lumotlarni Kiritish</h2>
+          <h2 style={{ color: colors.primary }}>1. Ma'lumotlarni kiritish</h2>
 
           {/* Supply Input */}
           <div className="input-group">
@@ -251,7 +251,7 @@ function SolverPage() {
 
           {/* Cost Matrix */}
           <div className="input-group">
-            <label style={{ color: colors.textSecondary }}>Xarajat Matritsasi</label>
+            <label style={{ color: colors.textSecondary }}>Xarajat matritsasi</label>
             <div className="cost-matrix">
               {costs.map((row, i) => (
                 <div key={i} className="matrix-row">
@@ -273,15 +273,15 @@ function SolverPage() {
 
           {/* Algorithm Selection */}
           <div className="input-group">
-            <label style={{ color: colors.textSecondary }}>Algoritm Tanlang</label>
+            <label style={{ color: colors.textSecondary }}>Algoritm tanlang</label>
             <select value={algorithm} onChange={(e) => setAlgorithm(e.target.value)}>
-              <option value="northWest">North-West Corner Method</option>
-              <option value="vogel">Vogel's Approximation Method</option>
+              <option value="northWest">North-West Corner method</option>
+              <option value="vogel">Vogel's Approximation method</option>
             </select>
           </div>
 
           <button className="solve-btn" onClick={handleSolve}>
-            <Zap size={20} /> Masalani Yeching
+            <Zap size={20} /> Masalani yeching
           </button>
         </div>
 
@@ -297,7 +297,7 @@ function SolverPage() {
 
             {/* Allocation Table */}
             <div className="result-table">
-              <h3 style={{ color: colors.primary }}>Taqsimlash Jadvali</h3>
+              <h3 style={{ color: colors.primary }}>Taqsimlash jadvali</h3>
               <table>
                 <tbody>
                   {result.alloc.map((row, i) => (
@@ -317,14 +317,14 @@ function SolverPage() {
             {/* Total Cost */}
             <div className="total-cost">
               <div className="cost-display">
-                <span className="cost-label">Jami Xarajat:</span>
+                <span className="cost-label">Jami xarajat:</span>
                 <span className="cost-value">{result.totalCost}</span>
               </div>
             </div>
 
             {/* Steps */}
             <div className="steps-section">
-              <h3 style={{ color: colors.primary }}>Tafsilotni Ko'rish ({currentStep + 1}/{result.steps.length})</h3>
+              <h3 style={{ color: colors.primary }}>Tafsilotni ko'rish ({currentStep + 1}/{result.steps.length})</h3>
               {result.steps[currentStep] && (
                 <div className="step-display">
                   <p className="step-note">{result.steps[currentStep].note}</p>
